@@ -3,5 +3,5 @@
 ##
 # Define the version
 module HSS
-  VERSION = '1.2.0'
+  VERSION = Gem.loaded_specs['hss']&.version&.to_s || '0.0.0.dev'
 end

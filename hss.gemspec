@@ -3,7 +3,7 @@ require 'hss/version'
 
 Gem::Specification.new do |s|
   s.name        = 'hss'
-  s.version     = HSS::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', HSS::VERSION).delete_prefix('v')
   s.required_ruby_version = '>= 2.6'
 
   s.summary     = 'SSH helper'
